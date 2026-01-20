@@ -1,0 +1,47 @@
+.vip {
+    margin-top: 64px;
+}
+
+.vipnaslov > p {
+    color: #F2F2F2;
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 24px;
+    text-align: center;
+
+}
+
+.vipnaslov > p > span {
+    color: #AFFC41;
+    text-align: center;
+
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 32px; /* 200% */
+}
+
+@media screen and (min-width: 481px ){
+
+    .vip {
+        margin-top: 128px;
+    }
+
+    .vipnaslov > p {
+        color: #F2F2F2;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 32px;
+    }
+
+    .vipnaslov > p > span {
+        color: #AFFC41;
+        text-align: center;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 32px; /* 200% */
+    }
+}

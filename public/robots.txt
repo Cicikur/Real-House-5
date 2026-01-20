@@ -1,0 +1,14 @@
+# robots.txt for House 5 Nightclub
+
+User-agent: *
+Allow: /
+
+# Disallow specific paths if needed
+# Disallow: /admin/
+# Disallow: /private/
+
+# Sitemap location
+Sitemap: https://www.house5.club/sitemap.xml
+
+# Crawl delay to prevent overloading your server (optional)
+Crawl-delay: 10

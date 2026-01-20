@@ -1,0 +1,54 @@
+
+.deskription > p {
+    color: #F2F2F2;
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 24px;
+    padding: 0 10px;
+    margin-bottom: 16px;
+}
+
+
+
+
+/* Tablet styles (portrait) */
+@media screen and (min-width: 481px) and (max-width: 768px) {
+
+
+    .deskription > p {
+        font-size: 15px;
+        line-height: 28px;
+        padding: 0 15px;
+        margin-bottom: 20px;
+    }
+
+
+}
+
+/* Tablet styles (landscape) */
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+
+
+    .deskription > p {
+        font-size: 15px;
+        line-height: 30px;
+        max-width: 90%;
+        margin: 0 auto 20px;
+    }
+
+
+}
+
+/* Desktop styles */
+@media screen and (min-width: 1025px) {
+
+
+    .deskription > p {
+        font-size: 16px;
+        line-height: 32px; /* 200% */
+        margin: 0 auto 25px;
+    }
+
+
+}

@@ -1,0 +1,29 @@
+.navbar {
+    background-color: #0E0E0E;
+    height: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+    padding-left: 32px;
+    padding-right: 116px;
+}
+
+.nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    color: #c3c3c3;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 3.2px;
+    gap: 32px;
+
+}
+
+.socials {
+    background-color: #0E0E0E;
+    padding: 16px;
+}
+

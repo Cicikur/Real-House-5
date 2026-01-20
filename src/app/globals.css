@@ -1,0 +1,432 @@
+@import "tailwindcss";
+
+p {
+    text-align: justify;
+}
+
+p {
+    text-align: justify;
+}
+
+ .deskription > p {
+    color: #F2F2F2;
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 24px;
+    padding: 0 10px;
+    margin-bottom: 16px;
+}
+
+h2 {
+    color: #F2F2F2;
+    text-align: center;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 9.6px;
+    text-transform: uppercase;
+}
+
+.shots > h2 {
+    color: #AFFC41;
+    font-size: 24px;
+    font-style: italic;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 9.6px;
+    text-transform: uppercase;
+}
+
+.shots > h3 {
+    text-align: center;
+    font-size: 16px;
+    line-height: 160%; /* 38.4px */
+    letter-spacing: 4.8px;
+    text-transform: uppercase;
+}
+
+
+h2 > span {
+    color: #AFFC41;
+    font-size: 24px;
+    font-style: italic;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 9.6px;
+    text-transform: uppercase;
+}
+
+
+
+h3 {
+    color: #CECECE;
+    text-align: center;
+    font-size: 16px; /* Smaller for mobile */
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: 3px; /* Reduced for mobile */
+    text-transform: uppercase;
+    padding: 0 10px;
+}
+
+h1 {
+    color: #CECECE;
+    text-align: center;
+    font-size: 16px; /* Smaller for mobile */
+    font-style: normal;
+    font-weight: 400;
+    line-height: 90%;
+    letter-spacing: 3px; /* Reduced for mobile */
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    padding: 0 10px;
+}
+
+h3 > span {
+    color: #AFFC41;
+    font-size: 16px; /* Smaller on mobile */
+    font-style: italic;
+    font-weight: 700;
+    letter-spacing: 2.5px; /* Reduced for mobile */
+    text-transform: uppercase;
+}
+
+h1 > span {
+    color: #AFFC41;
+    font-size: 16px; /* Smaller on mobile */
+    font-style: italic;
+    font-weight: 700;
+    line-height: 90%;
+    letter-spacing: 2.5px; /* Reduced for mobile */
+    text-transform: uppercase;
+}
+
+
+
+@media screen and (min-width: 481px) and (max-width: 768px) {
+     h1 {
+        color: #CECECE;
+        text-align: center;
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 90%; /* 21.6px */
+        letter-spacing: 4.8px;
+        text-transform: uppercase;
+    }
+
+   .deskription > p {
+        font-size: 15px;
+        line-height: 28px;
+        padding: 0 15px;
+        margin-bottom: 20px;
+    }
+
+
+    h1 > span {
+        color: #AFFC41;
+        font-size: 24px;
+        font-style: italic;
+        font-weight: 700;
+        line-height: normal;
+        letter-spacing: 9.6px;
+        text-transform: uppercase;
+    }
+
+    h3 {
+        color: #CECECE;
+        text-align: center;
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 90%; /* 21.6px */
+        letter-spacing: 4.8px;
+        text-transform: uppercase;
+    }
+
+    .shots > h3 {
+        color: #CECECE;
+        text-align: center;
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 90%; /* 21.6px */
+        letter-spacing: 4.8px;
+        text-transform: uppercase;
+    }
+
+    h3 > span {
+        color: #AFFC41;
+        font-size: 24px;
+        font-style: italic;
+        font-weight: 700;
+        line-height: normal;
+        letter-spacing: 9.6px;
+        text-transform: uppercase;
+    }
+
+    h2 {
+        color: #F2F2F2;
+        text-align: center;
+        font-size: 48px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        letter-spacing: 9.6px;
+        text-transform: uppercase;
+    }
+
+
+     h2 > span {
+        color: #AFFC41;
+        font-size: 48px;
+        font-style: italic;
+        font-weight: 700;
+        line-height: normal;
+        letter-spacing: 9.6px;
+        text-transform: uppercase;
+    }
+
+    .shots > h2 {
+        color: #AFFC41;
+        font-size: 48px;
+        font-style: italic;
+        font-weight: 700;
+        line-height: normal;
+        letter-spacing: 9.6px;
+        text-transform: uppercase;
+    }
+
+
+}
+
+/* Tablet styles (landscape) */
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+     h2 {
+        color: #F2F2F2;
+        text-align: center;
+        font-size: 48px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        letter-spacing: 9.6px;
+        text-transform: uppercase;
+    }
+
+
+     h2 > span {
+        color: #AFFC41;
+
+        font-size: 48px;
+        font-style: italic;
+        font-weight: 700;
+        line-height: normal;
+        letter-spacing: 9.6px;
+        text-transform: uppercase;
+    }
+
+    .shots > h2 {
+        color: #AFFC41;
+        font-size: 48px;
+        font-style: italic;
+        font-weight: 700;
+        line-height: normal;
+        letter-spacing: 9.6px;
+        text-transform: uppercase;
+    }
+
+    .shots > h3 {
+        text-align: start;
+        font-size: 24px;
+        line-height: 80%; /* 38.4px */
+        letter-spacing: 4.8px;
+        text-transform: uppercase;
+    }
+
+    h3 {
+        color: #CECECE;
+        text-align: center;
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 90%; /* 21.6px */
+        letter-spacing: 4.8px;
+        text-transform: uppercase;
+    }
+
+    h1 {
+        color: #CECECE;
+        text-align: center;
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 90%; /* 21.6px */
+        letter-spacing: 4.8px;
+        text-transform: uppercase;
+    }
+
+    h3 > span {
+        color: #AFFC41;
+
+        font-size: 24px;
+        font-style: italic;
+        font-weight: 700;
+        line-height: normal;
+        letter-spacing: 9.6px;
+        text-transform: uppercase;
+    }
+
+    h1 > span {
+        color: #AFFC41;
+
+        font-size: 24px;
+        font-style: italic;
+        font-weight: 700;
+        line-height: normal;
+        letter-spacing: 9.6px;
+        text-transform: uppercase;
+    }
+
+    .deskription > p {
+        font-size: 15px;
+        line-height: 30px;
+        max-width: 90%;
+        margin: 0 auto 20px;
+    }
+
+
+
+}
+
+@media screen and (min-width: 1025px) {
+    h2 {
+        color: #F2F2F2;
+        font-size: 48px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        letter-spacing: 9.6px;
+        text-transform: uppercase;
+    }
+
+    h2 > span {
+
+        color: #AFFC41;
+        text-align: center;
+        font-size: 48px;
+        font-style: italic;
+        font-weight: 700;
+        line-height: normal;
+        letter-spacing: 9.6px;
+        text-transform: uppercase;
+    }
+
+    h1 {
+        color: #CECECE;
+        text-align: center;
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 90%; /* 21.6px */
+        letter-spacing: 4.8px;
+        text-transform: uppercase;
+    }
+
+    h1 > span {
+
+        color: #AFFC41;
+        font-size: 24px;
+        font-style: italic;
+        font-weight: 700;
+        line-height: 90%;
+        letter-spacing: 4.8px;
+        text-transform: uppercase;
+
+    }
+
+    h3 {
+        color: #CECECE;
+        text-align: center;
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 90%; /* 21.6px */
+        letter-spacing: 4.8px;
+        text-transform: uppercase;
+    }
+
+    h3 > span {
+
+        color: #AFFC41;
+        font-size: 24px;
+        font-style: italic;
+        font-weight: 700;
+        line-height: 90%;
+        letter-spacing: 4.8px;
+        text-transform: uppercase;
+
+    }
+
+    .deskription > p {
+        font-size: 16px;
+        line-height: 32px; /* 200% */
+
+        margin: 0 auto 25px;
+    }
+
+    .shots > h2 {
+        color: #AFFC41;
+        text-align: center;
+        font-size: 48px;
+        font-style: italic;
+        font-weight: 700;
+        line-height: normal;
+        letter-spacing: 9.6px;
+        text-transform: uppercase;
+
+    }
+
+    .parti > h2 {
+        text-align: start;
+    }
+
+    .shots > h3 {
+        text-align: start;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 160%; /* 38.4px */
+        letter-spacing: 4.8px;
+        text-transform: uppercase;
+    }
+
+    .futer > h4 {
+        color: #C3C3C3;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 900;
+        line-height: normal;
+        letter-spacing: 4px;
+        text-transform: uppercase;
+    }
+
+    .futer > h5 {
+        color: #C3C3C3;
+
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+    }
+
+    .futer > p {
+        color: #AFFC41;
+
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+    }
+}
+
